@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akinola Elijah — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Akinola Elijah, Frontend Developer specializing in React, Tailwind CSS, Bootstrap, and WordPress-driven web experiences."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="icon"
+      href="./img/file_00000000d520724684d8ec2df6314238.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <!-- Custom cursor dot -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+
+    <!-- Loading sequence -->
+    <div class="preloader" id="preloader">
+      <div class="preloader__line">
+        <span class="preloader__prompt">$</span>
+        <span class="preloader__text" id="preloaderText"></span
+        ><span class="preloader__cursor">▌</span>
+      </div>
+    </div>
+
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- NAV -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="#top" class="nav__logo"
+          ><img src="./img/file_00000000d520724684d8ec2df6314238.png" alt="logo.png" class="img_logo"></a
+        >
+        <nav class="nav__links" id="navLinks">
+          <a href="#about"><span class="nav__num">01</span>about</a>
+          <a href="#skills"><span class="nav__num">02</span>stack</a>
+          <a href="#experience"><span class="nav__num">03</span>experience</a>
+          <a href="#work"><span class="nav__num">04</span>work</a>
+          <a href="#contact"><span class="nav__num">05</span>contact</a>
+        </nav>
+        <a href="#contact" class="nav__cta">Let's talk</a>
+        <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Stack</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero__bg-grid" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow reveal-up">
+              <span class="eyebrow__dot"></span>available for select engagements
+              — Q3 2026
+            </p>
+            <h1 class="hero__title">
+              <span class="reveal-line"
+                ><span class="reveal-line__inner"
+                  >Building interfaces</span
+                ></span
+              >
+              <span class="reveal-line"
+                ><span class="reveal-line__inner"
+                  >that feel <em>inevitable</em></span
+                ></span
+              >
+              <span class="reveal-line"
+                ><span class="reveal-line__inner">to use.</span></span
+              >
+            </h1>
+            <p class="hero__desc reveal-up" style="--delay: 0.55s">
+              I'm Akinola Elijah, a frontend developer with 9 years turning
+              designs into fast, accessible interfaces — from React applications
+              to WordPress builds clients can actually maintain. Formerly at
+              companies you've used on a bad day and a good one.
+            </p>
+            <div class="hero__actions reveal-up" style="--delay: 0.7s">
+              <a href="#work" class="btn btn--primary"
+                ><span>View selected work</span></a
+              >
+              <a href="#contact" class="btn btn--ghost"
+                ><span>Get in touch</span></a
+              >
+            </div>
+          </div>
+
+          <div class="hero__editor reveal-up" style="--delay: 0.4s">
+            <div class="editor">
+              <div class="editor__bar">
+                <div class="editor__dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="editor__tab">about-me.ts</div>
+              </div>
+              <div class="editor__body">
+                <pre class="editor__code" id="typedCode"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">
+          <span>scroll</span>
+          <div class="hero__scroll-line"><i></i></div>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <div class="marquee">
+        <div class="marquee__track">
+          <span>HTML &amp; CSS</span><span>•</span><span>REACT JS</span
+          ><span>•</span> <span>TAILWIND CSS</span><span>•</span
+          ><span>BOOTSTRAP</span><span>•</span> <span>JAVASCRIPT</span
+          ><span>•</span><span>WORDPRESS</span><span>•</span>
+          <span>HTML &amp; CSS</span><span>•</span><span>REACT JS</span
+          ><span>•</span> <span>TAILWIND CSS</span><span>•</span
+          ><span>BOOTSTRAP</span><span>•</span> <span>JAVASCRIPT</span
+          ><span>•</span><span>WORDPRESS</span><span>•</span>
+        </div>
+      </div>
+
+      <!-- ABOUT -->
+      <section class="section about" id="about">
+        <div class="section__inner">
+          <div class="section__head">
+            <p class="eyebrow reveal-up">
+              <span class="eyebrow__mono">01 /</span> about
+            </p>
+            <h2 class="section__title reveal-up">
+              A decade spent turning<br />designs into interfaces.
+            </h2>
+          </div>
+          <div class="about__grid">
+            <div class="about__text reveal-up">
+              <p>
+                I started out tweaking CSS on a university club site at 2am and
+                never really left the habit of chasing pixel-perfect layouts
+                until they're right. Since then I've built frontends for two
+                venture-backed startups and one company most of the planet has
+                an app for, shipping interfaces that hold up across every screen
+                size without anyone noticing the work behind them — which is the
+                whole point.
+              </p>
+              <p>
+                My approach is unglamorous on purpose: build the boring,
+                semantic version first, then layer on interaction and polish. I
+                care about clean markup, consistent design systems, and sites
+                that stay fast even as they grow.
+              </p>
+            </div>
+            <div class="about__stats">
+              <div class="stat reveal-up">
+                <span class="stat__num" data-count="9">0</span>
+                <span class="stat__suffix">+</span>
+                <span class="stat__label">years building for the web</span>
+              </div>
+              <div class="stat reveal-up">
+                <span class="stat__num" data-count="60">0</span>
+                <span class="stat__suffix">+</span>
+                <span class="stat__label">websites &amp; web apps shipped</span>
+              </div>
+              <div class="stat reveal-up">
+                <span class="stat__num" data-count="30">0</span>
+                <span class="stat__suffix">+</span>
+                <span class="stat__label">WordPress sites launched</span>
+              </div>
+              <div class="stat reveal-up">
+                <span class="stat__num" data-count="98">0</span>
+                <span class="stat__suffix">+</span>
+                <span class="stat__label"
+                  >avg. Lighthouse performance score</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section skills" id="skills">
+        <div class="section__inner">
+          <div class="section__head">
+            <p class="eyebrow reveal-up">
+              <span class="eyebrow__mono">02 /</span> stack
+            </p>
+            <h2 class="section__title reveal-up">
+              Tools I reach for<br />without thinking twice.
+            </h2>
+          </div>
+
+          <div class="skills__layout">
+            <div class="skillbars">
+              <div class="skillbar reveal-up">
+                <div class="skillbar__top">
+                  <span>HTML</span><span class="skillbar__pct">98%</span>
+                </div>
+                <div class="skillbar__track">
+                  <div class="skillbar__fill" data-fill="98"></div>
+                </div>
+              </div>
+              <div class="skillbar reveal-up">
+                <div class="skillbar__top">
+                  <span>CSS</span><span class="skillbar__pct">96%</span>
+                </div>
+                <div class="skillbar__track">
+                  <div class="skillbar__fill" data-fill="96"></div>
+                </div>
+              </div>
+              <div class="skillbar reveal-up">
+                <div class="skillbar__top">
+                  <span>Bootstrap</span><span class="skillbar__pct">90%</span>
+                </div>
+                <div class="skillbar__track">
+                  <div class="skillbar__fill" data-fill="90"></div>
+                </div>
+              </div>
+              <div class="skillbar reveal-up">
+                <div class="skillbar__top">
+                  <span>JavaScript</span><span class="skillbar__pct">94%</span>
+                </div>
+                <div class="skillbar__track">
+                  <div class="skillbar__fill" data-fill="94"></div>
+                </div>
+              </div>
+              <div class="skillbar reveal-up">
+                <div class="skillbar__top">
+                  <span>React JS</span><span class="skillbar__pct">92%</span>
+                </div>
+                <div class="skillbar__track">
+                  <div class="skillbar__fill" data-fill="92"></div>
+                </div>
+              </div>
+              <div class="skillbar reveal-up">
+                <div class="skillbar__top">
+                  <span>Tailwind CSS</span
+                  ><span class="skillbar__pct">93%</span>
+                </div>
+                <div class="skillbar__track">
+                  <div class="skillbar__fill" data-fill="93"></div>
+                </div>
+              </div>
+              <div class="skillbar reveal-up">
+                <div class="skillbar__top">
+                  <span>WordPress</span><span class="skillbar__pct">85%</span>
+                </div>
+                <div class="skillbar__track">
+                  <div class="skillbar__fill" data-fill="85"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tagcloud">
+              <span class="tag reveal-up">HTML5</span>
+              <span class="tag reveal-up">CSS3</span>
+              <span class="tag reveal-up">Sass</span>
+              <span class="tag reveal-up">Bootstrap</span>
+              <span class="tag reveal-up">JavaScript (ES6+)</span>
+              <span class="tag reveal-up">React JS</span>
+              <span class="tag reveal-up">Redux</span>
+              <span class="tag reveal-up">Tailwind CSS</span>
+              <span class="tag reveal-up">WordPress</span>
+              <span class="tag reveal-up">PHP (Basics)</span>
+              <span class="tag reveal-up">Figma to Code</span>
+              <span class="tag reveal-up">Responsive Design</span>
+              <span class="tag reveal-up">Git &amp; GitHub</span>
+              <span class="tag reveal-up">REST APIs</span>
+              <span class="tag reveal-up">Webpack / Vite</span>
+              <span class="tag reveal-up">Accessibility (a11y)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="section experience" id="experience">
+        <div class="section__inner">
+          <div class="section__head">
+            <p class="eyebrow reveal-up">
+              <span class="eyebrow__mono">03 /</span> experience
+            </p>
+            <h2 class="section__title reveal-up">
+              Where the work<br />actually happened.
+            </h2>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline__line">
+              <div class="timeline__line-fill" id="timelineFill"></div>
+            </div>
+
+            <div class="timeline__item reveal-up">
+              <div class="timeline__dot"></div>
+              <div class="timeline__date">2023 — Present</div>
+              <div class="timeline__card">
+                <h3>
+                  Senior Frontend Developer <span>· Northstar Systems</span>
+                </h3>
+                <p>
+                  Leading the frontend team rebuilding the core product UI in
+                  React and Tailwind CSS. Introduced a shared component library
+                  that cut new-feature build time by 40%.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline__item reveal-up">
+              <div class="timeline__dot"></div>
+              <div class="timeline__date">2020 — 2023</div>
+              <div class="timeline__card">
+                <h3>Frontend Developer <span>· Verdant Cloud</span></h3>
+                <p>
+                  Owned the customer-facing dashboard used by 40K+ daily active
+                  users. Migrated a legacy jQuery codebase to React with zero
+                  downtime across an 8-month rollout.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline__item reveal-up">
+              <div class="timeline__dot"></div>
+              <div class="timeline__date">2018 — 2020</div>
+              <div class="timeline__card">
+                <h3>Frontend Developer <span>· Fielder Labs</span></h3>
+                <p>
+                  Built the first version of an internal design system now used
+                  across 200+ pages. Reduced average page load time from 4.2s to
+                  under 1.5s.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline__item reveal-up">
+              <div class="timeline__dot"></div>
+              <div class="timeline__date">2016 — 2018</div>
+              <div class="timeline__card">
+                <h3>Junior Web Developer <span>· Orbital Studio</span></h3>
+                <p>
+                  Built and maintained WordPress and Bootstrap sites for three
+                  consumer-facing clients, learning the hard way why
+                  cross-browser testing isn't optional.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORK -->
+      <section class="section work" id="work">
+        <div class="section__inner">
+          <div class="section__head">
+            <p class="eyebrow reveal-up">
+              <span class="eyebrow__mono">04 /</span> selected work
+            </p>
+            <h2 class="section__title reveal-up">
+              A few things worth<br />a closer look.
+            </h2>
+          </div>
+
+          <div class="projects">
+            <article class="project reveal-up">
+              <div class="project__media">
+                <div class="project__glyph">01</div>
+              </div>
+              <div class="project__body">
+                <div class="project__meta">
+                  <span>Web Application</span>
+                  <span>React · Tailwind CSS · REST API</span>
+                </div>
+                <h3>Ledger — real-time expense dashboard</h3>
+                <p>
+                  A responsive React dashboard visualizing 12M+ transactions
+                  with instant filtering and sub-200ms UI updates, built to
+                  replace a clunky legacy admin panel.
+                </p>
+                <a href="#" class="project__link"
+                  ><span>View case study</span><i>→</i></a
+                >
+              </div>
+            </article>
+
+            <article class="project reveal-up">
+              <div class="project__media">
+                <div class="project__glyph">02</div>
+              </div>
+              <div class="project__body">
+                <div class="project__meta">
+                  <span>Design System</span>
+                  <span>React · JavaScript · Storybook</span>
+                </div>
+                <h3>Forge — component library &amp; design system</h3>
+                <p>
+                  A shared React component library adopted by 200+ engineers,
+                  cutting the median time to ship a new feature from 40 minutes
+                  to under 4.
+                </p>
+                <a href="#" class="project__link"
+                  ><span>View case study</span><i>→</i></a
+                >
+              </div>
+            </article>
+
+            <article class="project reveal-up">
+              <div class="project__media">
+                <div class="project__glyph">03</div>
+              </div>
+              <div class="project__body">
+                <div class="project__meta">
+                  <span>WordPress</span>
+                  <span>WordPress · PHP · Bootstrap</span>
+                </div>
+                <h3>Gateway — custom WordPress theme &amp; CMS</h3>
+                <p>
+                  A fully custom WordPress theme for a 14-page marketing site,
+                  reducing client content-update time from days to minutes and
+                  improving load speed by 70%.
+                </p>
+                <a href="#" class="project__link"
+                  ><span>View case study</span><i>→</i></a
+                >
+              </div>
+            </article>
+
+            <article class="project reveal-up">
+              <div class="project__media">
+                <div class="project__glyph">04</div>
+              </div>
+              <div class="project__body">
+                <div class="project__meta">
+                  <span>Marketing Site</span>
+                  <span>HTML · CSS · Tailwind CSS</span>
+                </div>
+                <h3>Anchor — landing page revamp</h3>
+                <p>
+                  A pixel-perfect, hand-coded landing page rebuild with zero
+                  layout shift and full accessibility support, shipped with no
+                  customer-facing downtime.
+                </p>
+                <a href="#" class="project__link"
+                  ><span>View case study</span><i>→</i></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact">
+        <div class="section__inner">
+          <div class="contact__grid">
+            <div>
+              <p class="eyebrow reveal-up">
+                <span class="eyebrow__mono">05 /</span> contact
+              </p>
+              <h2 class="contact__title reveal-up">
+                Got something<br />worth building?
+              </h2>
+              <p class="contact__desc reveal-up">
+                I take on a small number of consulting and full-time engagements
+                each year. If it involves hard technical problems and a team
+                that cares about the craft, I'd like to hear about it.
+              </p>
+              <a
+                href="mailto:akinolapc@gmail.com"
+                class="contact__email reveal-up"
+              >
+                akinolapc@gmail.com
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path
+                    d="M4 16L16 4M16 4H7M16 4V13"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <form class="contact__form reveal-up" id="contactForm">
+              <div class="field">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Jane Doe"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="jane@company.com"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me about the project…"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">
+                <span id="submitLabel">Send message</span>
+              </button>
+            </form>
+          </div>
+
+          <div class="socials reveal-up">
+            <a href="#" target="_blank" rel="noopener">GitHub</a>
+            <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="#" target="_blank" rel="noopener">Twitter / X</a>
+            <a href="#" target="_blank" rel="noopener">Resume ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <span
+            >© 2026 Akinola Elijah. Built from scratch, deployed with
+            care.</span
+          >
+          <a href="#top" class="footer__top">Back to top ↑</a>
+        </div>
+      </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
